@@ -517,7 +517,7 @@
           let info = d.desc || '';
           if (d.slot === 'weapon') info = 'Weapon  ATK +' + d.atk + (d.mag ? '  MAG +' + d.mag : '');
           else if (d.slot === 'armor') info = 'Armor  DEF +' + d.def;
-          G.text(info, 14, H - 14, { size: 8, color: C.gray });
+          G.text(info, 14, H - 17, { size: 8, color: C.cyan });
         }
       }
     },

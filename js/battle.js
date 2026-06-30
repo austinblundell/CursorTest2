@@ -673,12 +673,11 @@
     }
 
     // message window (top) when not pure command
-    const showMsg = this.state !== 'command' || this.msg;
     if (this.state !== 'command') {
-      G.box(4, 6, W - 8, 24);
+      G.box(4, 6, W - 8, 30);
       const lines = G.wrap(this.msg || '', W - 24, 8);
-      G.text(lines[0] || '', 12, 14, { size: 8, color: C.cream });
-      if (lines[1]) G.text(lines[1], 12, 14, { size: 8 }); // single-line expected
+      G.text(lines[0] || '', 12, 12, { size: 8, color: C.cream });
+      if (lines[1]) G.text(lines[1], 12, 22, { size: 8, color: C.cream });
     }
 
     this.renderBottom(ctx);
