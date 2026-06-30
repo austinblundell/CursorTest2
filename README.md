@@ -54,18 +54,16 @@ recommended.)
 
 ## Deploying to GitHub Pages
 
-This repo includes a GitHub Actions workflow (`.github/workflows/deploy.yml`)
-that publishes the site automatically.
+This repository's Pages is configured to **deploy from a branch** (`main` /
+root), and `index.html` lives at the repository root with a `.nojekyll` file, so
+**no extra setup is required**: once these files are on `main`, GitHub Pages
+serves the game automatically at
 
-1. Push to `main`.
-2. In the repository, go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+```
+https://austinblundell.github.io/CursorTest2/
+```
 
-The site will be served at `https://<user>.github.io/<repo>/`
-(here: `https://austinblundell.github.io/CursorTest2/`).
-
-Alternatively you can use **Deploy from a branch** → `main` / root, since
-`index.html` lives at the repository root.
+To change the deployment method, see **Settings → Pages → Build and deployment**.
 
 ## Project layout
 
